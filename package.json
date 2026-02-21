@@ -1,0 +1,24 @@
+{
+  "name": "git-blame-shame",
+  "version": "1.0.0",
+  "description": "Claude Code skill that runs git blame and theatrically roasts the author of bad code when you express frustration during refactoring",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "README.md"
+  ],
+  "keywords": [
+    "claude-code",
+    "skill",
+    "git-blame",
+    "code-review",
+    "agent-skill"
+  ],
+  "author": "willypt",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/willypt/git-blame-shame.git"
+  },
+  "homepage": "https://github.com/willypt/git-blame-shame#readme"
+}
